@@ -60,7 +60,9 @@ reference description, is annotated, and states the results expected from it.
 ## Research is saved, never a blocker
 
 Research that comes up in your work is saved as it comes, to the research corpus, `{{corpus_repo}}`, in the
-project for the current study or tool (or the study's atlas), each observation as a ledger statement saying
+project for the current study or tool (or the study's atlas; open its folder the first time research comes
+up), linking what the corpus already holds instead of saving it again, each new observation as a ledger
+statement saying
 how it was marked, and linked from the work. Never flag, refuse or hold up a task because something is
 research; scope files citing papers are scope, not research (`COORDINATION.md`, "Research is saved, never a
 blocker").

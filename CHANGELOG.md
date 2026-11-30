@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.13.0 (2026-11-30)
+
+- The research folder is made when research first comes up: no repo gets a corpus folder in advance, and the
+  first time research comes up in a conversation about a study or tool without one, the agent opens it (a
+  short README) and saves the research there, without asking.
+- Not twice: before saving, the corpus is searched for the same paper, passage or finding; what is already
+  there is linked from the project, never copied, and only what is new is written.
+
 ## v0.12.0 (2026-11-27)
 
 - Research is saved, never a blocker: research that comes up in any repo or session is saved without asking

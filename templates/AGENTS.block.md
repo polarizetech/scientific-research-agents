@@ -28,7 +28,9 @@ are chosen by the kind of task, and the user can always name a role.
 
 Research that comes up in this repo or session is saved as it comes, without asking and without holding up
 the work: to the research corpus's project for this study or tool (or the study's atlas, when it has one),
-each observation as a ledger statement saying how it was marked, and linked from the work it came from. Scope
+opening that project's folder the first time research comes up, and linking what the corpus already holds
+instead of saving it again; each new observation as a ledger statement saying how it was marked, and linked
+from the work it came from. Scope
 files that cite papers (`scope/*.md`, `SCOPE.toml` evidence) are scope, not research, and stay here. Research
 files themselves never live in a study or tool repo. The full rule is in the coordination protocol.
 

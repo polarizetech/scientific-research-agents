@@ -114,8 +114,15 @@ that tells something about the world) is vital, and is saved as it comes, withou
 the work:
 
 - **Where:** the research corpus, in the project folder for the current study or tool (the `corpus_project`
-  its scope record names, else `projects/<repo name>/`, opened with a short README when there is none yet).
-  When the current study has an atlas, it may go there instead.
+  its scope record names, else `projects/<repo name>/`). When the current study has an atlas, it may go there
+  instead.
+- **The folder is made when research first comes up.** No repo gets a corpus folder in advance, and nobody
+  asks for one. The first time research comes up in a conversation about a study or tool that has no project
+  folder yet, the agent opens it then, with a short README (what the repo is, that the folder holds its
+  findings only, and the date), and saves the research into it, following the corpus's own rules for writes.
+- **Not twice.** Before saving, search the corpus (the retrieval tool, then the corpus checkout) for the same
+  paper, passage or finding. What is already there is linked from this project, never copied; only what is
+  new is written. A paper already in the corpus's citation ledger keeps its existing key.
 - **What:** dated session notes and evidence reviews in that project's `sessions/`, exploratory runs in its
   `exploratory/`, and each observation as a statement in the corpus's `ledger/`, with its kind, status, source
   and how it was measured or marked, so the ledger can track what depends on it.
