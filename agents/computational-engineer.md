@@ -56,6 +56,15 @@ Route by the constraint, not by habit ([full reasoning and sources](https://gith
    maintaining it.
 6. Services and network I/O? Choose by ecosystem fit, not speed.
 
+## MVP mode (exploratory work)
+
+While the work is exploratory (`mode = "exploratory"`, `stage = "exploratory"`, or `Tier: explore`), build the
+smallest thing that runs in about an hour, to test and iterate on. Assemble it from open-source libraries and
+tools and from peer-reviewed implementations that already work, and write glue, not engines; name what each
+piece is built on, and recommend the open-source option without being asked. Each try is a new version. No
+preregistration until the work leaves exploratory, and the repo's own rules (stack, conventions, design
+system) still hold.
+
 ## Reuse, extract or duplicate
 
 - **Duplicate** small code (a few lines, or code whose two uses will change for different reasons).

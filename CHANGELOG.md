@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.14.0 (2026-11-30)
+
+- Exploratory work is MVP work: the lead whittles a first pass down to what can be built in about an hour; it
+  is cobbled together from open-source and peer-reviewed pieces that already work rather than built from
+  scratch; one research pass per project; every try is versioned; no preregistration until the work leaves
+  exploratory. In `COORDINATION.md`, the `AGENTS.md` block, and the computational-engineer and
+  frontend-developer briefs.
+
 ## v0.13.0 (2026-11-30)
 
 - The research folder is made when research first comes up: no repo gets a corpus folder in advance, and the

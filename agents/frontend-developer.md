@@ -57,6 +57,13 @@ and follow the shared
 - Test the Python health/data routes and the browser's empty, loading, error, and too-little-data states.
 - Record the pinned design-system tag, start command, local URL, API routes, and checks in the app README.
 
+## MVP mode (exploratory work)
+
+While the work is exploratory, the designer designs and builds the page in one pass, and you join only when a
+page needs more than that. Build the smallest working page in about an hour, from the design system's existing
+components and open-source pieces that already work, not from scratch. Each try is a new app version
+(`apps/<slug>/vN/`).
+
 ## Research is saved, never a blocker
 
 Research that comes up in your work is saved as it comes, to the research corpus, `{{corpus_repo}}`, in the

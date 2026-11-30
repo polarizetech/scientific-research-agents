@@ -91,6 +91,28 @@ Some work has to happen in sequence:
 
 No amount of parallelism skips the person's decision on a scientific feature.
 
+## Exploratory work is MVP work
+
+Most work is exploratory (a study's `mode = "exploratory"`, a unit's or tool's `stage = "exploratory"`, or a
+scope's `Tier: explore`), and exploratory work is built as a scrappy MVP:
+
+- **Scope it to an hour.** When the person brings up a project or app, the lead helps define it, then whittles
+  the first pass down to something that can be built in about an hour, to test and iterate on. It proposes
+  what to cut, in plain words; the person decides.
+- **Cobble, don't build from scratch.** Use working open-source tools and libraries, and pieces from
+  peer-reviewed work, wherever they exist, and write the glue between them. Recommend the open-source option
+  without being asked, and name what each piece is built on. New code is for what nothing covers.
+- **The design system, as it is.** A page uses the design system's existing components and tokens, built in
+  one pass (the designer's MVP mode).
+- **One research pass per project**, at the start, to find the established pieces to reuse and the papers the
+  numbers come from. Then build.
+- **Version every try.** Each iteration is a new app version (`apps/<slug>/vN/`) or a tool release with a
+  changelog line, so what changed between tries can always be traced.
+- **No preregistration while exploratory.** Preregistration, claims and the stricter scope and evidence rules
+  start when the work leaves exploratory. Until then nothing it shows is a finding.
+- **Within the repo's rules.** MVP mode trades polish for speed, not the repo's rules for how things are built:
+  its kind, stack, conventions and design system still hold.
+
 ## Hypothesis impacts across units and studies
 
 In a scaffold study, `HYPOTHESIS.toml` is the dependency graph and each unit's `SCOPE.toml` carries its local
