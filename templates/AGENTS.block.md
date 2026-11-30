@@ -48,6 +48,9 @@ subagents, the lead may delegate; otherwise apply the relevant brief in the curr
 - **The science gate.** A scientific feature goes researcher, then the person's decision, then engineer.
   Nothing skips the person's decision.
 - **Parallel only when independent**: different files, at most three at a time, each in its own worktree.
+- **Exploratory is MVP.** Scope a first pass to what can be built in about an hour; cobble it together from
+  open-source and peer-reviewed pieces that already work rather than building from scratch; one research pass
+  per project; version every try; no preregistration until the work leaves exploratory.
 - **Start cheap, escalate on a signal**: two failed attempts, a design decision across many files, or
   subtle scientific or statistical judgment. Escalate the task, not the session.
 - **Codex:** {{codex_routing}}
